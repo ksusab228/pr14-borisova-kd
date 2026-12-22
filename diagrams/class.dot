@@ -1,0 +1,13 @@
+digraph G { graph [pad=.22,nodesep=.38,ranksep=.38,bgcolor="white"];
+ node [shape=box,style="filled,rounded",fontname="Arial",fontsize=15,fillcolor="#e8f2f8",color="#386589",margin=".18,.11"];
+ edge [fontname="Arial",fontsize=13,color="#36546a"];
+ node[shape=record,style=filled];
+a[label="{BonusCalculatorTest|- calculator: BonusCalculator\l|kpiBoundary(kpi, expected)\lnegativeSalaryMustBeRejected()\lfifteenYears() / sixteenYears()\laddFullBonusTest()\l}"];
+b[label="{BonusCalculator|+ calculate(EmployeePerformance): double\l}"];
+c[label="{«record» EmployeePerformance|salary: double\lkpiPercent: double\lrating: int\lyears: int\l}"];
+d[label="{SelfCheck|+ main(String[])\l- tests()\l- verify(name, row)\l}"];
+a->b[label="JUnit 5"];
+d->b[label="CSV и проверки"];
+b->c[style=dashed,label="читает"];
+a->c[style=dashed,label="создаёт"];
+}
